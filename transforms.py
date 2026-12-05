@@ -10,7 +10,7 @@ making distant objects appear smaller and converge toward a central point.
 
 Author: [Your Name]
 Version: 1.0
-License: MIT
+License: Proprietary, all rights reserved
 """
 
 from typing import Tuple

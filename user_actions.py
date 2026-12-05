@@ -11,7 +11,7 @@ The input system manages horizontal movement through continuous velocity control
 
 Author: [Your Name]
 Version: 1.0
-License: MIT
+License: Proprietary, all rights reserved
 """
 
 from typing import Tuple, List, Optional

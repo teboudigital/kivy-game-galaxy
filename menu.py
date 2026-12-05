@@ -13,7 +13,7 @@ The menu system supports:
 
 Author: [Your Name]
 Version: 1.0
-License: MIT
+License: Proprietary, all rights reserved
 """
 
 from typing import Union
