@@ -98,5 +98,5 @@ Read `docs/steps/` in order, from installation to quality and release practices.
 
 ## License
 
-MIT. See `LICENSE`.
+Private product. All rights reserved. See `LICENSE`.
 

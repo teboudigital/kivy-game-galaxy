@@ -10,7 +10,7 @@ All notable changes to this project are documented in this file.
 - Comprehensive docs under `docs/` and `docs/steps/`.
 - Pure core logic helpers and initial unit tests.
 - Packaging metadata (`pyproject.toml`).
-- Contribution guidelines and MIT license.
+- Contribution guidelines and license.
 
 ### Changed
 - Replaced legacy prototype files with maintainable architecture.
